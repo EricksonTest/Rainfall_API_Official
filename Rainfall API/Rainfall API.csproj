@@ -8,29 +8,9 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <Using Include="TechTalk.SpecFlow"/>
-    </ItemGroup>
-
-    <ItemGroup>
-        <PackageReference Include="Cucumber.CucumberExpressions" Version="18.0.1" />
-        <PackageReference Include="Gherkin" Version="32.0.0" />
         <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.13.0" />
         <PackageReference Include="NUnit3TestAdapter" Version="5.0.0" />
-        <PackageReference Include="Reqnroll" Version="2.3.0" />
         <PackageReference Include="Reqnroll.NUnit" Version="2.3.0" />
-        <PackageReference Include="Reqnroll.SpecFlowCompatibility" Version="2.3.0" />
-        <PackageReference Include="Selenium.Support" Version="4.29.0" />
-        <PackageReference Include="Selenium.WebDriver.ChromeDriver" Version="133.0.6943.12600" />
         <PackageReference Include="FluentAssertions" Version="8.0.1" />
-        <PackageReference Include="System.Collections" Version="4.3.0" />
-        <PackageReference Include="System.ComponentModel.TypeConverter" Version="4.3.0" />
-        <PackageReference Include="System.IO" Version="4.3.0" />
-        <PackageReference Include="System.Linq" Version="4.3.0" />
-        <PackageReference Include="System.Net.Http" Version="4.3.4" />
-        <PackageReference Include="System.Runtime.Serialization.Primitives" Version="4.3.0" />
-        <PackageReference Include="System.Text.Json" Version="9.0.2" />
-        <PackageReference Include="System.Threading.Tasks" Version="4.3.0" />
-        <PackageReference Include="System.ValueTuple" Version="4.5.0" />
-        <PackageReference Include="System.Xml.XmlDocument" Version="4.3.0" />
     </ItemGroup>
 </Project>

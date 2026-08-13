@@ -1,0 +1,14 @@
+# IDE and build output
+.idea/
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.binlog
+
+# macOS
+.DS_Store
+
+# SpecFlow/Reqnroll generated test sources
+*.feature.cs
